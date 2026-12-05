@@ -1,3 +1,5 @@
+import CurrentYear from "./components/CurrentYear";
+
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-white text-slate-900 font-sans">
@@ -225,7 +227,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="py-8 px-6 border-t border-slate-100 text-center text-sm text-slate-400">
         <p>
-          © {new Date().getFullYear()} IApara Devs ·{" "}
+          © <CurrentYear /> IApara Devs ·{" "}
           <a href="https://martinezdavel.cloud" className="hover:text-slate-600 transition-colors">
             martinezdavel.cloud
           </a>
