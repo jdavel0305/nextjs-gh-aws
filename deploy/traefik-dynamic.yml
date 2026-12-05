@@ -1,0 +1,15 @@
+http:
+  routers:
+    nextjs-gh-aws:
+      rule: "Host(`martinezdavel.cloud`)"
+      entryPoints:
+        - websecure
+      tls:
+        certResolver: letsencrypt
+      service: nextjs-gh-aws
+
+  services:
+    nextjs-gh-aws:
+      loadBalancer:
+        servers:
+          - url: "http://localhost:3000"
