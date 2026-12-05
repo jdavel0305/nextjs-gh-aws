@@ -34,7 +34,7 @@ jobs:
             set -e
             cd /opt/nextjs-gh-aws
             git pull origin main
-            npm ci --omit=dev
+            npm ci 
             npm run build
             systemctl restart nextjs-gh-aws
             systemctl is-active --quiet nextjs-gh-aws && echo "Service up" || (echo "Service failed" && exit 1)
